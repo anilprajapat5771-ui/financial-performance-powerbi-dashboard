@@ -4,7 +4,9 @@ A 5-page Power BI report built to answer three business questions on a company's
 
 > **Dataset:** Microsoft's public *Financial Sample* (700 transactions, 5 countries, 6 products, 5 segments, Sep 2013 – Dec 2014).
 
-<!-- TIP: add screenshots of each page here, e.g.  ![Executive Summary](images/executive-summary.png) -->
+![Executive Summary](images/01-executive-summary.jpg)
+
+📄 **[View the full report as PDF](FinancialSample_CaseStudy.pdf)** (no Power BI needed)
 
 ---
 
@@ -44,6 +46,36 @@ A 5-page Power BI report built to answer three business questions on a company's
 
 All pages share Year, Country, Segment and Product slicers.
 
+### 📸 Page Screenshots
+
+<details>
+<summary><b>Q1 – Best Month</b></summary>
+
+![Q1 – Best Month](images/02-best-month.jpg)
+
+</details>
+
+<details>
+<summary><b>Q2 – Country Performance</b></summary>
+
+![Q2 – Country Performance](images/03-country-performance.jpg)
+
+</details>
+
+<details>
+<summary><b>Q3 – Product & Segment</b></summary>
+
+![Q3 – Product & Segment](images/04-product-segment.jpg)
+
+</details>
+
+<details>
+<summary><b>Data Quality</b></summary>
+
+![Data Quality](images/05-data-quality.jpg)
+
+</details>
+
 ## 🛠️ How It Was Built
 
 **Power Query (cleaning)**
@@ -81,6 +113,8 @@ All pages share Year, Country, Segment and Product slicers.
 1. Download [`PowerBI_CaseStudy.zip`](PowerBI_CaseStudy.zip) and unzip it
 2. Open `FinancialSample_CaseStudy.pbix` in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free)
 3. If prompted, point the data source to the included `Financial Sample.xlsx`
+
+No Power BI? Open the [PDF export](FinancialSample_CaseStudy.pdf) instead.
 
 ## 🧰 Tools
 
