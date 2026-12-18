@@ -88,4 +88,4 @@ Power BI Desktop · Power Query · DAX · Data Modeling
 
 ---
 
-**Author:** Anil Kumar · [LinkedIn](https://www.linkedin.com/in/anil-prajapat-56a885191)
+**Author:** Anil Kumar · [LinkedIn](https://www.linkedin.com/in/anil-prajapat-data)
